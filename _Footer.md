@@ -1,0 +1,1 @@
+Man sollte seine Anmeldedaten nicht allgemein Speichern, weil so kann sie jeder einsehen ;)
