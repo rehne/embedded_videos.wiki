@@ -33,8 +33,8 @@ Die nächsten Schritte werden sein unsere Ideen und Entwürfe umzusetzen, die Do
 
 ##Nützliches & Links
 
-https://www.youtube.com/?gl=DE&hl=de
-https://vimeo.com
-https://www.airbnb.de
-http://www.asdala.de/netz/html/video.html
-https://www.unibw.de/rz-webauftritt/videoeinbindung
+* [Youtube](https://www.youtube.com/?gl=DE&hl=de)
+* [Vimeo](https://vimeo.com)
+* [Airbnb](https://www.airbnb.de)
+* [HOW TO Beispiele (www.asdala.de)](http://www.asdala.de/netz/html/video.html) 
+* [HOW TO Beispiele (www.unibw.de)](https://www.unibw.de/rz-webauftritt/videoeinbindung)
