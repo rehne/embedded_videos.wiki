@@ -32,13 +32,13 @@ Die Seite selbst wird in unserem Entwurfmuster von Github mithilfe des **gh-page
 Die nächsten Schritte werden sein unsere Ideen und Entwürfe umzusetzen, die Dokumentation weiterzuführen und die Recherche weitestgehend abzuschließen.
 Auf dem von Github bereitgestellten Web-Space wird unser Projekt auf folgender URL zu finden sein 
 
-[Link zu der Seite Embedded_Videos](http://rehne.github.io/embedded_videos/)
+[Link zu der Seite Embedded_Videos](http://rehne.github.io/embedded_videos/){:target="_blank"}
 
 
 ##Nützliches & Links
 
-* [Youtube](https://www.youtube.com/?gl=DE&hl=de)
-* [Vimeo](https://vimeo.com)
-* [Airbnb](https://www.airbnb.de)
-* [HOW TO Beispiele (www.asdala.de/..)](http://www.asdala.de/netz/html/video.html) 
-* [HOW TO Beispiele (www.unibw.de/..)](https://www.unibw.de/rz-webauftritt/videoeinbindung)
+* [Youtube](https://www.youtube.com/?gl=DE&hl=de){:target="_blank"}
+* [Vimeo](https://vimeo.com){:target="_blank"}
+* [Airbnb](https://www.airbnb.de){:target="_blank"}
+* [HOW TO Beispiele (www.asdala.de/..)](http://www.asdala.de/netz/html/video.html){:target="_blank"}
+* [HOW TO Beispiele (www.unibw.de/..)](https://www.unibw.de/rz-webauftritt/videoeinbindung){:target="_blank"}
