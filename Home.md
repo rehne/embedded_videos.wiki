@@ -29,7 +29,11 @@ Die Seite selbst wird in unserem Entwurfmuster von Github mithilfe des **gh-page
 
 ## Die nächsten Schritte
 
-Die nächsten Schritte werden sein unsere Ideen und Entwürfe umzusetzen, die Dokumentation weiterzuführen und die weitestgehend Recherche abzuschließen.
+Die nächsten Schritte werden sein unsere Ideen und Entwürfe umzusetzen, die Dokumentation weiterzuführen und die Recherche weitestgehend abzuschließen.
+Auf dem von Github bereitgestellten Web-Space wird unser Projekt auf folgender URL zu finden sein 
+
+[Link zu der Seite Embedded_Videos](http://rehne.github.io/embedded_videos/)
+
 
 ##Nützliches & Links
 
