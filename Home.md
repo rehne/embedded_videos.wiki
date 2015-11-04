@@ -1,6 +1,6 @@
 > **Home Embedded_Videos**
 
-#Thema & Ziel
+## Thema & Ziel
 
 ### Thema : Embedded_Videos
 
@@ -19,12 +19,17 @@ geklärt werden.
 
 Die Seite selbst wird in unserem Entwurfmuster von Github mithilfe des **gh-pages** branch erstellt und mit Github bearbeitet.
 
-### Derzeitiger Projektstand
+## Derzeitiger Projektstand
 
 * Github-Führerschein ✓
 * Dokumentation ~
 * Recherche ~
 * Repository und Github eingerichtet ✓
+* Entwürfe auf Papier erstellt ✓ 
 
-#Nützliches & Links
+## Die nächsten Schritte
+
+Die nächsten Schritte werden sein unsere Ideen und Entwürfe umzusetzen, die Dokumentation weiterzuführen und die weitestgehend Recherche abzuschließen.
+
+##Nützliches & Links
 http://www.asdala.de/netz/html/video.html
