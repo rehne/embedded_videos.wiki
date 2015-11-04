@@ -1,1 +1,1 @@
-Man sollte seine Anmeldedaten nicht allgemein Speichern, weil so kann sie jeder einsehen ;)
+Das hier ist ein Footer :+1: 
