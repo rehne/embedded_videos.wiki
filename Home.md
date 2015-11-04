@@ -32,4 +32,9 @@ Die Seite selbst wird in unserem Entwurfmuster von Github mithilfe des **gh-page
 Die nächsten Schritte werden sein unsere Ideen und Entwürfe umzusetzen, die Dokumentation weiterzuführen und die weitestgehend Recherche abzuschließen.
 
 ##Nützliches & Links
+
+https://www.youtube.com/?gl=DE&hl=de
+https://vimeo.com
+https://www.airbnb.de
 http://www.asdala.de/netz/html/video.html
+https://www.unibw.de/rz-webauftritt/videoeinbindung
