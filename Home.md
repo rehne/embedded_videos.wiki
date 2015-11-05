@@ -4,6 +4,8 @@
 
 ### Thema : Embedded_Videos
 
+### von Christian Krenn und René Honnen
+
 Das Thema unseres Projekts ist die Einbindung/Einbettung von Inhalten, in unserem Fall Videos, auf Webseiten.
 
 ### Ziel
